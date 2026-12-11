@@ -26,5 +26,12 @@
     "email": "chatgptusedsliit@gmail.com",
     "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$WKQxzUgdOEeR9ENA3p0EoQ$nIZkyxHXGwhtwXj4RjxNVFWlAxppSWNigBx3xQxDpWk",
     "created_at": "2026-10-13T11:55:46.725767+00:00"
+  },
+  {
+    "id": "00f75e6d-4950-4e99-8b5f-9326519f61d4",
+    "name": "kamala anula",
+    "email": "kamalaanula7@gmail.com",
+    "password_hash": "$argon2id$v=19$m=65536,t=3,p=4$sXBq4qpT9hYOOL/p7g8x0w$jo9CJC3Plj1WLFG88dk6SR9wqQydzNHBLuPa++tWU/8",
+    "created_at": "2026-12-07T14:37:45.824351+00:00"
   }
 ]

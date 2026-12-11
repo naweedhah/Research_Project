@@ -33,3 +33,5 @@ node_modules/
 
 # Step 17 generated training logs
 components/c4_spatiotemporal_forecasting/Forecasting_Research/outputs/logs/step17_tft/
+
+backend/generated_reports/

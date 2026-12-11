@@ -18,9 +18,12 @@ from reportlab.platypus import (
 )
 
 from app.config import (
-    WARNINGS_FILE,
-    WARNING_SUMMARY_FILE,
     WARNING_PDF_DIR,
+)
+
+from app.services.warning_service import (
+    get_warning_summary,
+    get_warnings,
 )
 
 
@@ -39,8 +42,8 @@ def load_json(path: Path):
 
 
 def generate_warning_pdf():
-    warnings = load_json(WARNINGS_FILE)
-    summary = load_json(WARNING_SUMMARY_FILE)
+    summary = get_warning_summary()
+    warnings = get_warnings()["warnings"]
 
     WARNING_PDF_DIR.mkdir(
         parents=True,
